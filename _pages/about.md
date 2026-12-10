@@ -43,14 +43,14 @@ My research focuses on natural language processing and machine learning. My rese
 - **On the Perception Bottleneck of VLMs for Chart Understanding** (2025, Arxiv) — First author
   - Co-authors: Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He
   - GitHub code repository: Vision4Chart
-- **On the Universal Truthfulness Hyperplane Inside LLMs** (EMNLP 2024) — First author
+- **On the Universal Truthfulness Hyperplane Inside LLMs** (EMNLP 2024, Conference on Empirical Methods in Natural Language Processing) — First author
   - Co-authors: Shiqi Chen, Yu Cheng, Junxian He
   - GitHub code repository: Universal_Truthfulness_Hyperplane
-- **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation** (ICML 2024)
+- **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation** (ICML 2024, International Conference on Machine Learning)
   - Authors: Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He
-- **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models** (NeurIPS 2023)
+- **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models** (NeurIPS 2023, Neural Information Processing Systems)
   - Authors: Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He
-- **Composing Parameter-Efficient Modules with Arithmetic Operations** (NeurIPS 2023)
+- **Composing Parameter-Efficient Modules with Arithmetic Operations** (NeurIPS 2023, Neural Information Processing Systems)
   - Authors: Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He
 
 ## Contact
