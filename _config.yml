@@ -113,7 +113,7 @@ alexa_site_verification:
 yandex_site_verification:
 
 twitter:
-  username: &twitter
+  username: &twitter "junteng88716710"
 facebook:
   username:
   app_id:
