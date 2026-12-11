@@ -4,7 +4,7 @@ collection: publications
 category: conferences
 permalink: /publication/2023-c-eval
 excerpt: 'Paper published at NeurIPS 2023, Neural Information Processing Systems; Junteng Liu is a co-author.'
-date: 2023
+date: 2023-01-01
 venue: 'NeurIPS 2023'
 citation: 'Huang, Y., Bai, Y., Zhu, Z., Zhang, J., Zhang, J., Su, T., Liu, J., Lv, C., Zhang, Y., Lei, Y., Fu, Y., Sun, M., &amp; He, J. (2023). &quot;C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models.&quot; <i>NeurIPS 2023</i>.'
 ---
