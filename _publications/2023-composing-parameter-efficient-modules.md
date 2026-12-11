@@ -4,7 +4,7 @@ collection: publications
 category: conferences
 permalink: /publication/2023-composing-parameter-efficient-modules
 excerpt: 'Paper published at NeurIPS 2023, Neural Information Processing Systems; Junteng Liu is a co-author.'
-date: 2023
+date: 2023-01-01
 venue: 'NeurIPS 2023'
 citation: 'Zhang, J., Chen, S., Liu, J., &amp; He, J. (2023). &quot;Composing Parameter-Efficient Modules with Arithmetic Operations.&quot; <i>NeurIPS 2023</i>.'
 ---
